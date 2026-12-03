@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/AVAWolf3D/AVAWolf3D.csproj" />
+  <Project Path="tests/AVAWolf3D.Tests/AVAWolf3D.Tests.csproj" />
+</Solution>
